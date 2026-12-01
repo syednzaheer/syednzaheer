@@ -1,48 +1,101 @@
-<svg width="1140" height="230" viewBox="0 0 1140 230" xmlns="http://www.w3.org/2000/svg" font-family="'Cascadia Code','Fira Code',Consolas,monospace">
+
+<svg width="1140" height="270" viewBox="0 0 1140 270" xmlns="http://www.w3.org/2000/svg" font-family="'Cascadia Code','Fira Code',Consolas,monospace">
+
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2ea043"/>
-      <stop offset="100%" stop-color="#0d1117"/>
+      <stop offset="0%" stop-color="#A6D6C8"/>
+      <stop offset="100%" stop-color="#303947"/>
     </linearGradient>
+
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#2ea043" stroke-width="0.5" opacity="0.06"/>
+      <path d="M 24 0 L 0 0 0 24"
+            fill="none"
+            stroke="#A6D6C8"
+            stroke-width="0.5"
+            opacity="0.055"/>
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="1138" height="228" rx="14" fill="#0d1117" stroke="url(#edge)" stroke-width="1.4"/>
-  <rect x="1" y="1" width="1138" height="228" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1138" height="268" rx="14"
+        fill="#171A20" stroke="url(#edge)" stroke-width="1.4"/>
 
-  <!-- status row -->
-  <circle cx="34" cy="34" r="5" fill="#2ea043">
-    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="50" y="39" fill="#2ea043" font-size="12" letter-spacing="2">SYSTEM://ONLINE</text>
-  <text x="1106" y="39" fill="#484f58" font-size="12" text-anchor="end" letter-spacing="1">NSAKCET · HYDERABAD</text>
+  <rect x="1" y="1" width="1138" height="268" rx="14"
+        fill="url(#grid)"/>
 
-  <!-- name / role -->
-  <text x="34" y="82" fill="#e6edf3" font-size="30" font-weight="700" letter-spacing="1">SYED NOMAAN ZAHEER</text>
-  <text x="34" y="108" fill="#2ea043" font-size="15">Cybersecurity &amp; Systems Engineer</text>
+  <!-- Status -->
+  <circle cx="34" cy="34" r="5" fill="#A6D6C8"/>
 
-  <line x1="34" y1="126" x2="1106" y2="126" stroke="#21262d" stroke-width="1"/>
+  <text x="50" y="39" fill="#A6D6C8"
+        font-size="12" letter-spacing="2">
+    PROFILE://BUILDING
+  </text>
 
-  <!-- two-column readout — wide gap between columns, kept deliberately generous -->
+  <text x="1106" y="39" fill="#778096"
+        font-size="12" text-anchor="end" letter-spacing="1">
+    NSAKCET · HYDERABAD, INDIA
+  </text>
+
+  <!-- Identity -->
+  <text x="34" y="84" fill="#F1F0EA"
+        font-size="29" font-weight="700" letter-spacing="1">
+    SYED NOMAAN ZAHEER
+  </text>
+
+  <text x="34" y="110" fill="#A6D6C8" font-size="15">
+    Computer Science Engineering Student
+  </text>
+
+  <line x1="34" y1="130" x2="1106" y2="130"
+        stroke="#303947" stroke-width="1"/>
+
+  <!-- Left column -->
   <g font-size="13.5">
-    <text x="34"  y="154" fill="#7d8590">FOCUS</text>
-    <text x="150" y="154" fill="#c9d1d9">Operating Systems · Networking · Security</text>
+    <text x="34" y="158" fill="#778096">FOCUS</text>
+    <text x="150" y="158" fill="#D9DEDA">
+      Systems · Security · Networking
+    </text>
 
-    <text x="34"  y="180" fill="#7d8590">BUILDING</text>
-    <text x="150" y="180" fill="#c9d1d9">J.A.R.V.I.S. — voice-driven tool execution</text>
+    <text x="34" y="188" fill="#778096">EXPLORING</text>
+    <text x="150" y="188" fill="#D9DEDA">
+      Data Engineering · Data Science
+    </text>
 
-    <text x="34"  y="206" fill="#7d8590">RECORD</text>
-    <text x="150" y="206" fill="#c9d1d9">2 Yrs · 4 Sems · 36 Subjects · 0 Backlogs</text>
-
-    <text x="700" y="154" fill="#7d8590">OPEN TO</text>
-    <text x="820" y="154" fill="#c9d1d9">Cybersecurity · Backend</text>
-
-    <text x="700" y="180" fill="#7d8590">SHIPPED</text>
-    <text x="820" y="180" fill="#c9d1d9">Sentinel · AMACOS · Ranked 7th in SIH</text>
-
-    <text x="700" y="206" fill="#7d8590">CONNECT</text>
-    <text x="820" y="206" fill="#c9d1d9">syednzaheer15@gmail.com</text>
+    <text x="34" y="218" fill="#778096">BUILDING</text>
+    <text x="150" y="218" fill="#D9DEDA">
+      ULTRON AI · Voice-driven tool execution
+    </text>
   </g>
+
+  <!-- Right column -->
+  <g font-size="13.5">
+    <text x="700" y="158" fill="#778096">OPEN TO</text>
+    <text x="820" y="158" fill="#D9DEDA">
+      Engineering · Security · Data Internships
+    </text>
+
+    <text x="700" y="188" fill="#778096">PROJECTS</text>
+    <text x="820" y="188" fill="#D9DEDA">
+      Sentinel · DEFENDER · AMACOS
+    </text>
+
+    <text x="700" y="218" fill="#778096">CONNECT</text>
+    <text x="820" y="218" fill="#D9DEDA">
+      syednzaheer15@gmail.com
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="34" y1="238" x2="1106" y2="238"
+        stroke="#303947" stroke-width="1"/>
+
+  <text x="34" y="255" fill="#778096"
+        font-size="10" letter-spacing="1">
+    LEARNING BY BUILDING
+  </text>
+
+  <text x="1106" y="255" fill="#A6D6C8"
+        font-size="10" text-anchor="end" letter-spacing="1">
+    SYSTEMS · SECURITY · DATA
+  </text>
+
 </svg>
