@@ -1,9 +1,9 @@
-name: Refresh README cache-buster
+name: Refresh profile
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
-  workflow_dispatch:         # lets you trigger it manually from the Actions tab
+    - cron: "0 0 * * *"   # once a day, 00:00 UTC
+  workflow_dispatch:       # run it by hand from the Actions tab
 
 permissions:
   contents: write
@@ -12,23 +12,37 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Bump cache-bust value
-        run: |
-          TS=$(date +%s)
-          # Replace any existing cb=<value> with the current timestamp
-          sed -i -E "s/cb=[0-9A-Za-z]+/cb=${TS}/g" README.md
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      - name: Commit and push if changed
+      # Uses your PAT (secret GH_PAT, scope read:user) if you add one, which also
+      # counts private contributions. Otherwise falls back to the built-in token,
+      # then to the public contributions page.
+      - name: Build contribution graph
+        env:
+          GH_USER: syednzaheer
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_contrib_graph.py
+
+      - name: Build project cards
+        run: python scripts/generate_project_cards.py
+
+      - name: Bump card cache-buster
+        run: sed -i -E "s/cb=[0-9A-Za-z]+/cb=$(date +%s)/g" README.md
+
+      - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "chore: refresh readme card cache [skip ci]"
-            git push
+          git add README.md assets/contrib-graph.svg assets/card-*.svg
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
           else
-            echo "No changes to commit"
+            git commit -m "chore: refresh profile graph and card cache [skip ci]"
+            git push
           fi
