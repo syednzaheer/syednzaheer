@@ -1,21 +1,6 @@
-
 <p align="center">
-  <a href="https://github.com/syednzaheer">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=F1F0EA&fontSize=48&height=90&text=Syed%20Nomaan%20Zaheer" alt="Syed Nomaan Zaheer" />
-  </a>
+  <img src="assets/system-card.svg" alt="Syed Nomaan Zaheer, Computer Science Engineering student. Focus: systems, security, networking." width="880" />
 </p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=A6D6C8&center=true&vCenter=true&width=720&height=40&lines=Computer+Science+Engineering+Student;Systems+%C2%B7+Security+%C2%B7+Data;Learning+by+Building" alt="Profile tagline" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="assets/system-card.svg" alt="Syed Nomaan Zaheer - Technical Profile Card" width="880" />
-</p>
-
-<br>
 
 ## About
 
@@ -29,94 +14,14 @@ Currently, I'm developing **ULTRON AI**, a voice assistant that connects spoken 
 
 My interests are growing across systems engineering, cybersecurity, networking, software development, and data science and engineering. I'm still exploring these areas, with a focus on building a strong foundation rather than collecting technologies.
 
-<br>
-
 ## What I've Built
 
-<div align="center">
-
-  <a href="https://github.com/syednzaheer/Sentinel">
-    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=syednzaheer&repo=Sentinel&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&text_color=c9d1d9&hide_border=true&bg_color=00000000" alt="Sentinel repository card" />
-  </a>
-
-  <p><b>Sentinel</b></p>
-  <p>A distributed Linux monitoring and security platform with authenticated clients, live system metrics and anomaly detection.</p>
-
-  <br>
-
-  <a href="https://github.com/syednzaheer/Defender-SIH26153">
-    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=syednzaheer&repo=Defender-SIH26153&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&text_color=c9d1d9&hide_border=true&bg_color=00000000" alt="DEFENDER repository card" />
-  </a>
-
-  <p><b>DEFENDER</b></p>
-  <p>An LSTM-based network attack forecasting system that maps predicted activity to MITRE ATT&CK stages.</p>
-
-  <br>
-
-  <p><b>ULTRON AI</b></p>
-  <p>Currently in development. A voice-driven assistant using Gemini function calling, FastAPI and ElevenLabs TTS to execute real tool actions.</p>
-
-  <br>
-
-  <a href="https://github.com/syednzaheer/AMACOS">
-    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=syednzaheer&repo=AMACOS&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&text_color=c9d1d9&hide_border=true&bg_color=00000000" alt="AMACOS repository card" />
-  </a>
-
-  <p><b>AMACOS</b></p>
-  <p>A multi-agent campus operating system proof of concept developed during a 36-hour hackathon.</p>
-
-</div>
-
-## Current Focus
-
-**Systems & Linux**
-- Operating Systems
-- Linux internals and system-level fundamentals
-
-**Networking**
-- Computer Networking
-- Network protocols and system communication
-
-**Security**
-- Threat detection
-- Authentication and security engineering
-
-**Data**
-- Exploring Data Engineering and Data Science
-- Learning how to work with and understand data
-
-**Software Development**
-- Python and backend development
-- APIs, databases and software architecture
-
-## A Few Things About Me
-
-<table>
-  <tr>
-    <td><b>Currently Building</b></td>
-    <td>ULTRON AI — a voice-driven assistant</td>
-  </tr>
-  <tr>
-    <td><b>Currently Learning</b></td>
-    <td>Operating Systems, Networking, Databases and Security</td>
-  </tr>
-  <tr>
-    <td><b>Interested In</b></td>
-    <td>Systems, Cybersecurity, Data and Software Engineering</td>
-  </tr>
-  <tr>
-    <td><b>Open To</b></td>
-    <td>Internships, collaborative projects and practical engineering opportunities</td>
-  </tr>
-  <tr>
-    <td><b>Ask Me About</b></td>
-    <td>Python, Linux, Networking, Sentinel and backend development</td>
-  </tr>
-  <tr>
-    <td><b>Based In</b></td>
-    <td>Hyderabad, India</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/syednzaheer/Sentinel"><img src="assets/card-sentinel.svg" alt="Sentinel: distributed Linux monitoring and security platform" width="48%" /></a>
+  <a href="https://github.com/syednzaheer/Defender-SIH26153"><img src="assets/card-defender.svg" alt="DEFENDER: LSTM-based network attack forecasting" width="48%" /></a>
+  <a href="https://github.com/syednzaheer/AMACOS"><img src="assets/card-amacos.svg" alt="AMACOS: multi-agent campus operating system" width="48%" /></a>
+  <img src="assets/card-ultron.svg" alt="ULTRON AI: voice assistant, in development" width="48%" />
+</p>
 
 ## Experience
 
@@ -132,8 +37,6 @@ My interests are growing across systems engineering, cybersecurity, networking, 
 - Developed Python automation scripts and small applications.
 - Debugged and tested code to improve reliability.
 
-<br>
-
 ## Achievements & Activities
 
 - **3rd Rank** — SIH 2026 Internal Hackathon, NSAKCET; Team Apex Legion.
@@ -144,16 +47,12 @@ My interests are growing across systems engineering, cybersecurity, networking, 
 - **Participant** — HackFusion 2026, Sardar Patel Institute of Technology.
 - **Team Lead** — SAP Code Unnati Innovation Marathon 2025–26, Edunet Foundation; participated in the college internal round.
 
-<br>
-
 ## Certifications
 
 - Google Cloud Cybersecurity Certificate — Google Cloud Skills Boost
 - Introduction to Cybersecurity — Cisco Networking Academy
-- Deloitte Cyber Security Virtual Experience — Forage
+- Deloitte Australia Cyber Job Simulation — Forage
 - SAP Code Unnati Foundation Course — Edunet Foundation
-
-<br>
 
 ## Technology & Tools
 
@@ -178,7 +77,16 @@ My interests are growing across systems engineering, cybersecurity, networking, 
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
-<br>
+## Activity
+
+<p align="center">
+  <img src="assets/contrib-graph.svg" alt="Contribution graph for the last year" width="880" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=syednzaheer&show_icons=true&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&count_private=true&cb=CACHEBUST" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=syednzaheer&layout=compact&theme=tokyonight&title_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&langs_count=8&cb=CACHEBUST" alt="Most used languages" />
+</p>
 
 ## Elsewhere
 
@@ -189,22 +97,4 @@ My interests are growing across systems engineering, cybersecurity, networking, 
   <a href="mailto:syednzaheer15@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://instagram.com/syxd.zaheer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
-<br>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=syednzaheer&show_icons=true&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&hide_border=true&bg_color=00000000&count_private=true&cb=CACHEBUST" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=syednzaheer&layout=compact&theme=tokyonight&title_color=A6D6C8&hide_border=true&bg_color=00000000&langs_count=8&cb=CACHEBUST" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=syednzaheer&bg_color=00000000&color=A6D6C8&line=A6D6C8&point=F1F0EA&area=true&hide_border=true&cb=CACHEBUST" alt="GitHub contribution activity" />
-</p>
-
-<p align="center">
-  <sub>Learning by building, one project at a time.</sub>
 </p>
