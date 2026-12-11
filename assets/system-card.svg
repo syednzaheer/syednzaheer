@@ -1,6 +1,6 @@
 <svg width="880" height="228" viewBox="0 0 880 228" xmlns="http://www.w3.org/2000/svg"
      font-family="ui-monospace,'SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace"
-     role="img" aria-label="Syed Nomaan Zaheer, Computer Science Engineering student. Focus: systems, security, networking.">
+     role="img" aria-label="Syed Nomaan Zaheer, Computer Science Engineering student. Focus: technology, AI, automation, data and systems.">
 
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
@@ -30,22 +30,22 @@
   <!-- Left column -->
   <g font-size="13">
     <text x="28" y="150" fill="#778096" font-size="11" letter-spacing="1">FOCUS</text>
-    <text x="122" y="150" fill="#D9DEDA">Systems · Security · Networking</text>
+    <text x="122" y="150" fill="#D9DEDA">Technology · AI · Automation</text>
 
     <text x="28" y="177" fill="#778096" font-size="11" letter-spacing="1">EXPLORING</text>
-    <text x="122" y="177" fill="#D9DEDA">Data Engineering · Data Science</text>
+    <text x="122" y="177" fill="#D9DEDA">Data · Systems · Research</text>
 
     <text x="28" y="204" fill="#778096" font-size="11" letter-spacing="1">BUILDING</text>
-    <text x="122" y="204" fill="#D9DEDA">ULTRON AI · Voice-driven tool execution</text>
+    <text x="122" y="204" fill="#D9DEDA">ULTRON AI</text>
   </g>
 
   <!-- Right column -->
   <g font-size="13">
     <text x="470" y="150" fill="#778096" font-size="11" letter-spacing="1">OPEN TO</text>
-    <text x="548" y="150" fill="#D9DEDA">Security · Systems · Data Internships</text>
+    <text x="548" y="150" fill="#D9DEDA">Intern @ Canopryx</text>
 
     <text x="470" y="177" fill="#778096" font-size="11" letter-spacing="1">PROJECTS</text>
-    <text x="548" y="177" fill="#D9DEDA">Sentinel · DEFENDER · AMACOS</text>
+    <text x="548" y="177" fill="#D9DEDA">DEFENDER · Sentinel · CloudShield</text>
 
     <text x="470" y="204" fill="#778096" font-size="11" letter-spacing="1">CONTACT</text>
     <text x="548" y="204" fill="#D9DEDA">syednzaheer15@gmail.com</text>

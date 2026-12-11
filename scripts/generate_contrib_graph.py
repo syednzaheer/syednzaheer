@@ -121,7 +121,7 @@ def render(weeks, total):
         # header bar, like the reference
         f'<rect x="1" y="1" width="{W-2}" height="46" fill="#1D2129" clip-path="url(#card)"/>',
         f'<line x1="1" y1="47" x2="{W-1}" y2="47" stroke="#303947" stroke-width="1"/>',
-        f'<text x="{PAD}" y="30" fill="#F1F0EA" font-size="14" font-weight="700">{USER}\u2019s Contributions</text>',
+        f'<text x="{PAD}" y="30" fill="#F1F0EA" font-size="14" font-weight="700">My Contributions</text>',
         f'<text x="{W-PAD}" y="30" fill="{MUTED}" font-size="12" text-anchor="end">'
         f'{total} contributions in the last year</text>',
         f'<rect x="1" y="1" width="{W-2}" height="{h-2}" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.4"/>',

@@ -4,15 +4,17 @@
 
 ## About
 
-I'm a third-year Computer Science Engineering student at NSAKCET, Hyderabad. I enjoy understanding how technology works beyond the interface — how systems communicate, how applications behave, how data moves, and what happens when things don't work as expected.
+I'm a Computer Science Engineering student at NSAKCET, Hyderabad, who enjoys exploring technology, understanding how things work and building practical solutions.
 
-Most of my learning has come through building and experimenting.
+My interests span AI, automation, data, software systems and research. I'm interested in how technology can be used to solve real-world problems, whether through building applications, working with data or finding better ways to automate tasks.
 
-I built **Sentinel**, a distributed Linux monitoring and security platform, independently. I also worked on **DEFENDER**, a network attack forecasting system using PyTorch and LSTM for an NTRO problem statement at Smart India Hackathon 2026.
+I use Python and other tools to experiment, develop projects and turn ideas into working solutions. I enjoy learning independently, exploring unfamiliar areas and understanding the reasoning behind what I build.
 
-Currently, I'm developing **ULTRON AI**, a voice assistant that connects spoken requests to actual tool execution.
+I've had the opportunity to lead a six-member team at Smart India Hackathon 2025 and participate in events such as Agentathon 2025. Through TechShala, I've also contributed to STEM outreach by supporting workshops and helping students engage with technical concepts.
 
-My interests are growing across systems engineering, cybersecurity, networking, software development, and data science and engineering. I'm still exploring these areas, with a focus on building a strong foundation rather than collecting technologies.
+Currently, I'm working as a QA and Platform Testing Intern at Canopryx while continuing to explore different areas of technology and strengthen my technical foundation.
+
+I'm always interested in connecting with people, learning from new experiences and exploring opportunities across technology, AI, automation, data and research.
 
 ## What I've Built
 
@@ -25,11 +27,17 @@ My interests are growing across systems engineering, cybersecurity, networking, 
 
 ## Experience
 
-**Technical Outreach Associate — TechShala**  
-*September 2025 – October 2026*
+**QA and Platform Testing Intern — Canopryx**  
+*December 2026 – March 2027 · Remote*
 
-- Supported hands-on STEM and robotics workshops across schools.
-- Assisted with technical sessions, student guidance and workshop coordination.
+- Supporting software quality and platform testing through structured test planning, documenting observations and reporting issues.
+
+**STEM & Robotics Outreach Associate — TechShala**  
+*September 2025 – September 2026*
+
+- Supported hands-on STEM and robotics workshops across schools, assisting trainers during practical sessions.
+- Guided students through robotics and electronics activities, including work with Arduino Uno boards, and helped make technical concepts easier to understand.
+- Contributed to workshop coordination and the delivery of educational outreach programmes.
 
 **Python Programming Intern — SystemTron**  
 *December 2025*
@@ -58,20 +66,14 @@ My interests are growing across systems engineering, cybersecurity, networking, 
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+  <br>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <br>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <br>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <br>
-  <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
