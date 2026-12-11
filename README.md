@@ -86,8 +86,8 @@ I'm always interested in connecting with people, learning from new experiences a
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=syednzaheer&show_icons=true&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&count_private=true&cb=1796911503" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=syednzaheer&layout=compact&theme=tokyonight&title_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&langs_count=8&cb=1796911503" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=syednzaheer&show_icons=true&theme=tokyonight&title_color=A6D6C8&icon_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&count_private=true&cb=1797000064" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=syednzaheer&layout=compact&theme=tokyonight&title_color=A6D6C8&bg_color=171A20&border_color=303947&border_radius=14&langs_count=8&cb=1797000064" alt="Most used languages" />
 </p>
 
 ## Elsewhere
