@@ -393,6 +393,7 @@
 <rect x="836" y="137" width="12" height="12" rx="2" fill="#0E4429"/>
 <rect x="836" y="152" width="12" height="12" rx="2" fill="#39D353"/>
 <rect x="836" y="167" width="12" height="12" rx="2" fill="#0E4429"/>
+<rect x="836" y="182" width="12" height="12" rx="2" fill="#252B33"/>
 <circle cx="35" cy="227" r="7" fill="none" stroke="#8B93A7" stroke-width="1.2"/>
 <text x="35" y="231" fill="#8B93A7" font-size="10" font-weight="700" text-anchor="middle">?</text>
 <text x="50" y="231" fill="#8B93A7" font-size="11">Summary of commits, pull requests and issues opened.</text>
